@@ -22,7 +22,7 @@ public class MyController
     @GetMapping("/test1")
     public String test1(Model model) 
     {
-        // Model 객체를 이용해서 View에 Data 전달
+        // 스프링에 내장된 Model 객체를 이용해서 View에 Data 전달
         // 데이터만 설정이 가능
         model.addAttribute("name", "홍길동");
 

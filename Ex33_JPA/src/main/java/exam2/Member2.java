@@ -10,7 +10,7 @@ import jakarta.persistence.Table;
 import jakarta.persistence.Transient;
 
 @Entity
-@Table(name="JpaMember2")
+@Table(name="JPAMEMBER2")
 public class Member2 
 {
 	@Id
